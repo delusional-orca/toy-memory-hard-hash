@@ -29,7 +29,7 @@ The attacker is assumed to know the method, salt and key, and tries to get the s
 
 | Memory kept in version 5 | Result |
 |---|---|
-| Three quarters | Same output, about 10-11 times the work |
+| Same output, about 10-12 times the work (two runs)|
 | Half | Not finished within 20,000,000 hashes |
 | Quarter | Not finished within 20,000,000 hashes |
 
