@@ -25,11 +25,11 @@ Only the Python standard library is needed. The script makes a random key and sa
 
 ## Test results
 
-The attacker is assumed to know the method, salt and key, and tries to get the same output while storing fewer blocks. Figures are from one run and will vary.
+The attacker is assumed to know the method, salt and key, and tries to get the same output while storing fewer blocks. Figures are from two runs and will vary.
 
 | Memory kept in version 5 | Result |
 |---|---|
-| Same output, about 10-12 times the work (two runs)|
+| Three quarters | Same output, about 10-12 times the work (two runs) |
 | Half | Not finished within 20,000,000 hashes |
 | Quarter | Not finished within 20,000,000 hashes |
 
